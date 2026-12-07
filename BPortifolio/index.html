@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Betelehem Moges | Information Systems Portfolio</title>
+  <meta name="description" content="Portfolio of Betelehem Moges, a 4th-year Information Systems student at Worabe University, graduating in June 2026." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+Ethiopic:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Fixed Top Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-bracket">&lt;</span>Betelehem<span class="logo-accent">.IS</span><span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#about" class="nav-item" data-i18n="navAbout">About Me</a>
+        <a href="#skills" class="nav-item" data-i18n="navSkills">Technical Skills</a>
+        <a href="#contact" class="nav-item" data-i18n="navContact">Contact</a>
+        <button id="langToggle" class="lang-btn">አማርኛ</button>
+      </nav>
+
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-badge">
+            <span class="pulse-dot"></span>
+            <span data-i18n="heroBadge">Information Systems • Class of June 2026</span>
+          </div>
+          <h1><span data-i18n="heroGreeting">Hello, I'm</span> <span class="gradient-text" data-i18n="heroName">Betelehem Moges</span></h1>
+          <h2 class="hero-subtitle" data-i18n="heroRole">Information Systems Student &amp; Web Developer</h2>
+          <p class="hero-description" data-i18n="heroSubtitle">
+            I am a fourth-year Information Systems student at Worabe University, graduating in June 2026. I bridge business needs and technology through modern web development and Python-driven software solutions.
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">
+              <i class="fas fa-paper-plane"></i> <span data-i18n="btnHire">Get in Touch</span>
+            </a>
+            <a href="#skills" class="btn btn-outline">
+              <i class="fas fa-code"></i> <span data-i18n="btnSkills">Explore Skills</span>
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-number">4th</span>
+              <span class="stat-label" data-i18n="statYear">Year IS Student</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-number">7+</span>
+              <span class="stat-label" data-i18n="statSkills">Core Technologies</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-number">2026</span>
+              <span class="stat-label" data-i18n="statGrad">June Graduate</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="profile-card">
+            <div class="profile-img-wrapper">
+              <img src="images/becho.jpg" alt="Betelehem Moges" id="profile-photo" onerror="this.src='https://ui-avatars.com/api/?name=Betelehem+Moges&background=0f172a&color=38bdf8&size=400&font-size=0.35'" />
+            </div>
+            <div class="floating-badge badge-top">
+              <i class="fab fa-python"></i> Python Focus
+            </div>
+            <div class="floating-badge badge-bottom">
+              <i class="fas fa-globe"></i> Web &amp; IS
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Education Section -->
+    <section class="section section-alt" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="aboutTag">01. About Me</span>
+          <h2 data-i18n="aboutTitle">My Background &amp; Education</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text card">
+            <h3 data-i18n="aboutHeading">Bridging Business &amp; Technology</h3>
+            <p data-i18n="aboutText1">
+              I am a dedicated final-year Information Systems student at Worabe University, set to graduate in June 2026. My academic journey has equipped me with a strong foundation in systems analysis, database management, and full-stack web development.
+            </p>
+            <p data-i18n="aboutText2">
+              I am passionate about building responsive web applications and scalable backend systems. While I work comfortably across HTML, CSS, JavaScript, PHP, Java, and C++, Python is my primary focus for its versatility in automation, data handling, and backend development.
+            </p>
+            <div class="quick-info">
+              <div><i class="fas fa-graduation-cap"></i> <span data-i18n="infoDegree">BSc in Information Systems</span></div>
+              <div><i class="fas fa-university"></i> <span data-i18n="infoUni">Worabe University</span></div>
+              <div><i class="fas fa-calendar-check"></i> <span data-i18n="infoGrad">Graduating: June 2026</span></div>
+              <div><i class="fas fa-map-marker-alt"></i> <span data-i18n="infoLoc">Worabe, Ethiopia</span></div>
+            </div>
+          </div>
+
+          <div class="timeline-card card">
+            <img src="images/isrelated.jpg" alt="Information Systems" class="is-feature-img" onerror="this.src='https://placehold.co/600x300/0f172a/38bdf8?text=Information+Systems'" />
+            <h3 data-i18n="eduHeading">Education &amp; Focus</h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <span class="timeline-dot"></span>
+                <span class="timeline-date" data-i18n="eduDate">2023 – June 2026</span>
+                <h4 data-i18n="eduTitle">BSc in Information Systems</h4>
+                <p data-i18n="eduDesc">Worabe University Focusing on web technologies, database systems, systems analysis, and Python programming.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="skillsTag">02. Technical Expertise</span>
+          <h2 data-i18n="skillsTitle">Technologies &amp; Development Skills</h2>
+          <p data-i18n="skillsSub">Explore the web languages and programming tools I use to build modern solutions.</p>
+        </div>
+
+        <div class="filter-tabs">
+          <button class="filter-btn active" data-filter="all" data-i18n="filterAll">All Skills</button>
+          <button class="filter-btn" data-filter="web" data-i18n="filterWeb">Web Languages</button>
+          <button class="filter-btn" data-filter="programming" data-i18n="filterProg">Programming Languages</button>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card" data-category="web">
+            <div class="skill-icon html-color"><i class="fab fa-html5"></i></div>
+            <h4>HTML5</h4>
+            <p data-i18n="skillHtml">Semantic structure, accessible web content, and modern page layouts.</p>
+          </div>
+          <div class="skill-card" data-category="web">
+            <div class="skill-icon css-color"><i class="fab fa-css3-alt"></i></div>
+            <h4>CSS3</h4>
+            <p data-i18n="skillCss">Responsive design, Flexbox, CSS Grid, and glassmorphic UI styling.</p>
+          </div>
+          <div class="skill-card" data-category="web">
+            <div class="skill-icon js-color"><i class="fab fa-js"></i></div>
+            <h4>JavaScript</h4>
+            <p data-i18n="skillJs">Interactive web interfaces, DOM manipulation, and dynamic client-side logic.</p>
+          </div>
+          <div class="skill-card" data-category="web">
+            <div class="skill-icon php-color"><i class="fab fa-php"></i></div>
+            <h4>PHP</h4>
+            <p data-i18n="skillPhp">Server-side web development, form handling, and database integration.</p>
+          </div>
+          <div class="skill-card highlight-card" data-category="programming">
+            <div class="skill-icon python-color"><i class="fab fa-python"></i></div>
+            <h4 data-i18n="pythonTitle">Python (Primary Focus)</h4>
+            <p data-i18n="skillPython">My favorite language for automation, data processing, and backend systems.</p>
+          </div>
+          <div class="skill-card" data-category="programming">
+            <div class="skill-icon java-color"><i class="fab fa-java"></i></div>
+            <h4>Java</h4>
+            <p data-i18n="skillJava">Object-oriented programming and structured software development.</p>
+          </div>
+          <div class="skill-card" data-category="programming">
+            <div class="skill-icon cpp-color"><i class="fas fa-code"></i></div>
+            <h4>C++</h4>
+            <p data-i18n="skillCpp">Core algorithms, data structures, and problem-solving fundamentals.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="contactTag">GET IN TOUCH</span>
+          <h2 data-i18n="contactTitle">Let's Connect</h2>
+          <p data-i18n="contactSub">Open to internships, collaborative tech projects, and software development opportunities.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <a href="tel:+251972382440" class="contact-card">
+              <div class="c-icon"><i class="fas fa-phone-alt"></i></div>
+              <div>
+                <h4 data-i18n="phoneLabel">Phone Number</h4>
+                <p>0972382440</p>
+              </div>
+            </a>
+
+            <a href="mailto:betelihemmoges215@gmail.com" class="contact-card">
+              <div class="c-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <h4 data-i18n="emailLabel">Email Address</h4>
+                <p>betelihemmoges215@gmail.com</p>
+              </div>
+            </a>
+
+            <div class="contact-card">
+              <div class="c-icon"><i class="fas fa-university"></i></div>
+              <div>
+                <h4 data-i18n="uniLabel">University</h4>
+                <p data-i18n="uniValue">Worabe University, Ethiopia</p>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form card" id="contact-form">
+            <h3 data-i18n="formTitle">Send Me a Message</h3>
+            <div class="form-group">
+              <label for="name" data-i18n="formName">Your Name</label>
+              <input type="text" id="name" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="email" data-i18n="formEmail">Your Email</label>
+              <input type="email" id="email" placeholder="example@gmail.com" required />
+            </div>
+            <div class="form-group">
+              <label for="message" data-i18n="formMsg">Your Message</label>
+              <textarea id="message" rows="4" placeholder="Hello Betelehem..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">
+              <i class="fas fa-paper-plane"></i> <span data-i18n="formBtn">Send Message</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p data-i18n="footerText">&copy; 2026 Betelehem Moges. Designed and developed with HTML, CSS &amp; JavaScript.</p>
+      <div class="footer-socials">
+        <a href="mailto:betelihemmoges215@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        <a href="tel:+251972382440" aria-label="Phone"><i class="fas fa-phone"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
